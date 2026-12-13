@@ -259,6 +259,8 @@ StegoVault is developed strictly for educational, defensive, and digital-forensi
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
+---
 
+## Author
 
-
+- **Author:** [Vivek Rathod](https://vivekrathod-portfolio.vercel.app/)
